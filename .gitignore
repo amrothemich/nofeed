@@ -1,0 +1,12 @@
+# Android
+local.properties
+*.iml
+.gradle/
+build/
+.idea/
+
+# Chrome Extension
+node_modules/
+
+# OS
+.DS_Store

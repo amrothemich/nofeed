@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoFeed</string>
+    <string name="accessibility_service_description">NoFeed monitors browser URLs to block Reddit feeds while allowing individual posts. This helps you browse Reddit intentionally without getting caught in endless scrolling.</string>
+    <string name="service_status">Service Status</string>
+    <string name="enable_accessibility">Enable Accessibility Service</string>
+    <string name="service_enabled">Protected</string>
+    <string name="service_disabled">Not Protected</string>
+    <string name="blocked_title">Feed Blocked</string>
+    <string name="blocked_message">Reddit feeds are blocked to help you stay focused. You can still access individual posts directly.</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="what_blocked">What\'s Blocked</string>
+    <string name="what_allowed">What\'s Allowed</string>
+</resources>
